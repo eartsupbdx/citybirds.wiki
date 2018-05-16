@@ -37,4 +37,3 @@ Editez le fichier index.js pour y placer votre clé API:
 A la première ligne, remplacez VOTRE_CLE_API par la clé qui vous a été attribuée sur le site.
 Si vous l'avez oubliée, vous pouvez la retrouver en allant sur votre page profil: [http://www.citybirds.info/profil/](http://www.citybirds.info/profil/)
 
-## Configuration
