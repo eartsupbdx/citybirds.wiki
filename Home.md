@@ -29,6 +29,6 @@ Allez dans le dossier du projet:
 Installez les dépendances du projet: 
 `npm install`
 
-
+Pendant cette étape, soyez patient: si vous êtes sur un Raspberry PI Zero, en wifi, cela peut prendre quelques minutes, c'est normal.
 
 ## Configuration
