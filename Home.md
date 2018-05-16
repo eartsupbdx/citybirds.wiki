@@ -31,4 +31,10 @@ Installez les dépendances du projet:
 
 Pendant cette étape, soyez patient: si vous êtes sur un Raspberry PI Zero, en wifi, cela peut prendre quelques minutes, c'est normal.
 
+Editez le fichier index.js pour y placer votre clé API: 
+`sudo nano index.js`
+
+A la première ligne, remplacez VOTRE_CLE_API par la clé qui vous a été attribuée sur le site.
+Si vous l'avez oubliée, vous pouvez la retrouver en allant sur votre page profil: [http://www.citybirds.info/profil/](http://www.citybirds.info/profil/)
+
 ## Configuration
