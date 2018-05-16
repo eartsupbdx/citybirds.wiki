@@ -8,7 +8,8 @@ puis saisissez votre mot de passe.
 
 Vous arrivez dans le répertoire par défaut de votre Raspberry (/home/pi/).
 
-Téléchargez l'archive .zip du projet: 
+Téléchargez l'archive .zip du projet:
+
 `wget https://github.com/eartsupbdx/citybirds/archive/master.zip`
 
 Décompressez l'archive: 
