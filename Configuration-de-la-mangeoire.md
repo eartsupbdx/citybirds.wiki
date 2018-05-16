@@ -1,4 +1,4 @@
-## Installation
+
 Votre Raspberry Pi doit-être connecté au réseau wifi de votre maison.
 Retrouvez son adresse IP (par exemple en vous rendant sur la page d'administration de votre BOX internet ou de votre routeur).
 Une fois que vous connaissez l'adresse IP de votre raspberry, connectez-vous en SSH avec le terminal (Mac, Linux) ou [Putty](https://www.putty.org/) (PC).
