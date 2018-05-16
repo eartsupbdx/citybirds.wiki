@@ -1,0 +1,22 @@
+# Bienvenue sur le wiki Citybirds !
+
+Avant toute chose, créez votre compte sur le site [http://www.citybirds.info/](http://www.citybirds.info/).
+Une fois votre inscription terminée, notez bien la clé API qui vous est attribuée, et gardez-la pour vous, elle est confidentielle !
+
+
+## Assemblage de la mangeoire
+TODO : MARION
+
+## Installation
+Votre Raspberry Pi doit-être connecté au réseau wifi de votre maison.
+Retrouvez son adresse IP (par exemple en vous rendant sur la page d'administration de votre BOX internet ou de votre routeur).
+Une fois que vous connaissez l'adresse IP de votre raspberry, connectez-vous en SSH avec le terminal (Mac, Linux) ou [Putty](https://www.putty.org/) (PC).
+Par exemple, si votre Raspberry possède l'adresse IP 192.168.0.10, et que vous n'avez pas changé son login/mot de passe par défaut : 
+`ssh pi@192.168.0.10`
+puis saisissez votre mot de passe.
+
+Vous arrivez dans le répertoire par défaut de votre Raspberry (/home/pi/).
+
+
+
+## Configuration
