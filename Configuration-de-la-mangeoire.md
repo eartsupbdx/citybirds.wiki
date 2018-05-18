@@ -1,8 +1,8 @@
-#Branchements et pinouts du Raspberry et du détecteur PIR
+### Branchements et pinouts du Raspberry et du détecteur PIR
 ![](http://www.citybirds.info/wp-content/uploads/2018/05/PIPINS.jpg)
 ![](http://www.citybirds.info/wp-content/uploads/2018/05/PIRPINS.jpg)
 
-#Installation et configuration
+### Installation et configuration
 Votre Raspberry Pi doit-être connecté au réseau wifi de votre maison.
 Retrouvez son adresse IP (par exemple en vous rendant sur la page d'administration de votre BOX internet ou de votre routeur).
 Une fois que vous connaissez l'adresse IP de votre raspberry, connectez-vous en SSH avec le terminal (Mac, Linux) ou [Putty](https://www.putty.org/) (PC).
